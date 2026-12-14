@@ -1,0 +1,91 @@
+# ============================================================
+#  Bazar - konfiguracja
+#  Wszystkie teksty piszesz NORMALNIE - plugin sam zamienia je
+#  na small caps (kody kolorów &, {placeholdery} i `tekst w
+#  backtickach` zostają bez zmian). Plik zapisz jako UTF-8.
+# ============================================================
+
+settings:
+  expire-hours: 48          # po ilu godzinach oferta wygasa (trafia do kosza)
+  max-listings: 10          # maks. aktywnych ofert na gracza
+  tax-percent: 5.0          # prowizja od sprzedaży (0 = brak)
+  min-price: 1.0
+  max-price: 1000000000.0
+  currency: "$"
+  confirm-seconds: 5        # tyle sekund masz na drugie kliknięcie przy zakupie
+  # niewidzialny item (pakiet zasobów: assets/bazar/items/blank.json)
+  blank-item-model: "bazar:blank"
+  blacklist:                # tych przedmiotów nie da się wystawić
+    - BEDROCK
+    - BARRIER
+    - COMMAND_BLOCK
+    - CHAIN_COMMAND_BLOCK
+    - REPEATING_COMMAND_BLOCK
+    - STRUCTURE_BLOCK
+    - JIGSAW
+    - LIGHT
+    - SPAWNER
+    - DEBUG_STICK
+    - KNOWLEDGE_BOOK
+
+# Tytuły GUI = znaki z default.json (\uF808 cofa o 8 px, potem grafika)
+titles:
+  main:    "\uF808\uE02A"
+  profile: "\uF808\uE02B"
+  bought:  "\uF808\uE02C"
+  mine:    "\uF808\uE02D"
+  expired: "\uF808\uE02E"
+
+# Ikonki z default.json (przed każdą wstawiane jest automatycznie &f)
+icons:
+  price: "丑"
+  time: "乳"
+  seller: "乲"
+  check: "丏"
+  cross: "专"
+  warn: "亰"
+  star: "二"
+  swap: "亐"
+  marker: "亞"
+  gift: "丧"
+  plus: "乴"
+  rank: "乽"
+  lock: "乚"
+  info: "丠"
+  left: "乗"
+  right: "亂"
+
+messages:
+  prefix: "{i_star} &6bazar &8» &7"
+  no-permission: "&cnie masz uprawnień."
+  player-only: "&ctej komendy może użyć tylko gracz."
+  no-economy: "&cbrak systemu ekonomii (vault). zgłoś to administracji."
+  reloaded: "&aprzeładowano konfigurację."
+  sell-usage: "&cużycie: &f/rynek sprzedaj <cena>"
+  hand-empty: "&cmusisz trzymać przedmiot w ręku."
+  hand-changed: "&cprzedmiot w ręku się zmienił - spróbuj ponownie."
+  blacklisted: "&ctego przedmiotu nie można wystawić."
+  price-invalid: "&cnieprawidłowa cena. wpisz liczbę, np. 1500, 2k, 1.5m."
+  price-range: "&ccena musi być między &f{min} &ca &f{max}&c."
+  limit-reached: "&cosiągnięto limit ofert ({max})."
+  listed: "&awystawiono &f{item} &aza &e{price}&a. prowizja: &e{tax}%&a, oferta wygaśnie za &e{time}&a."
+  not-enough-money: "&cnie masz wystarczająco pieniędzy. potrzebujesz &e{price}&c."
+  own-listing: "&cnie możesz kupić własnej oferty."
+  listing-gone: "&ctej oferty nie ma już na rynku."
+  confirm-buy: "{i_price} &eklik ponownie, aby kupić za &f{price}"
+  bought: "&akupiono &f{item} &aza &e{price}&a. odbierz w &fprofil &8» &fkupione&a."
+  sold: "&agracz &f{buyer} &akupił &f{item}&a. otrzymujesz &e{payout} &7(prowizja {fee})&a."
+  offer-expired: "&eTwoja oferta &f{item} &ewygasła. odbierzesz ją w &fprofil &8» &fwygasłe&e."
+  waiting: "&emasz &f{count} &eprzedmiot(ów) do odebrania w &f/rynek &8» &fprofil&e."
+  inv-full: "&cnie masz miejsca w ekwipunku."
+  claimed: "&aodebrano &f{item}&a."
+  claimed-all: "&aodebrano przedmioty: &f{count}&a."
+  withdrawn: "&awycofano ofertę &f{item}&a."
+  withdrawn-all: "&awycofano oferty: &f{count}&a."
+  nothing: "&7nie ma tu nic do zrobienia."
+  search-set: "&awyszukiwanie: &f{query}"
+  search-cleared: "&awyczyszczono wyszukiwanie."
+  sign-no-space: "&cnie można otworzyć okienka w tym miejscu. wejdź w otwartą przestrzeń."
+  first-page: "&7to pierwsza strona."
+  last-page: "&7to ostatnia strona."
+  cancelled: "&7anulowano."

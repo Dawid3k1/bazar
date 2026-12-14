@@ -1,0 +1,19 @@
+name: Bazar
+version: '${project.version}'
+main: pl.bazar.BazarPlugin
+api-version: '1.21'
+description: Rynek graczy (bazar) z custom GUI
+depend: [Vault]
+softdepend: [XConomy]
+commands:
+  rynek:
+    description: Otwiera rynek graczy
+    aliases: [bazar]
+    usage: /rynek
+permissions:
+  bazar.use:
+    description: Korzystanie z rynku
+    default: true
+  bazar.admin:
+    description: Administracja rynkiem (reload)
+    default: op
